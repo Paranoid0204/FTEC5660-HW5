@@ -1,0 +1,36 @@
+{
+  "source": "INITIAL_INSTRUCTIONS scored on learn.json (80 questions), before any round",
+  "overall_accuracy_pct": 57.5,
+  "per_kind": {
+    "by how much": {
+      "correct": 12,
+      "total": 12,
+      "accuracy_pct": 100.0
+    },
+    "growth": {
+      "correct": 0,
+      "total": 15,
+      "accuracy_pct": 0.0
+    },
+    "change": {
+      "correct": 2,
+      "total": 19,
+      "accuracy_pct": 10.5
+    },
+    "average": {
+      "correct": 8,
+      "total": 10,
+      "accuracy_pct": 80.0
+    },
+    "share": {
+      "correct": 16,
+      "total": 16,
+      "accuracy_pct": 100.0
+    },
+    "ratio": {
+      "correct": 8,
+      "total": 8,
+      "accuracy_pct": 100.0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "T018",
+  "question": "How did Contingent rentals as a share of Total rent expense change from 2017 to 2018?",
+  "model_answer": -0.09392510495878845,
+  "correct_answer": -0.0939,
+  "formula": "((2221/186327)-(2419/188115))*100",
+  "relative_difference": 0.0002673584535511121,
+  "note": "All 100 test answers are within the scoring tolerance (correct=1). The desk answers are rounded to 4 decimals; the analyst follows the learned instruction not to round."
+}
